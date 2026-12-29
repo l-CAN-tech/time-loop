@@ -6,7 +6,7 @@ The city of Nerith is frozen in a time loop. Daxen Rhal moves through it with BI
 
 ![Chapter I: a wave frozen in time](screenshots/ch1-frozen-wave.jpg)
 
-> **Status:** in development. This page is a showcase. The source code is in a private repository, and I am happy to walk through it live.
+> **Status:** in development. This page is a showcase. The source code is kept in a separate repository, [time-loop-game](https://github.com/l-CAN-tech/time-loop-game), which is open for a limited time. I am happy to walk through it live.
 
 ## Core mechanics
 
